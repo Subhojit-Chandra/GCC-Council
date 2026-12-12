@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCC Council by MentorMyBoard | Governance-Led GCC Advisory & Setup Partnership</title>
+    <meta name="description" content="Build & scale your India Global Capability Centre (GCC) with boardroom confidence. 250+ years of collective board, technology, and operating leadership.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Fraunces -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#060E1A',
+                            900: '#0B192C',
+                            800: '#132540',
+                            700: '#1C3559',
+                            600: '#274878'
+                        },
+                        gold: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#E5A91A',
+                            700: '#B47E0B'
+                        },
+                        alabaster: '#F8FAFC',
+                        slate: {
+                            600: '#475569',
+                            200: '#E2E8F0'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        serif: ['"Fraunces"', 'Georgia', 'serif']
+                    },
+                    boxShadow: {
+                        'executive': '0 20px 40px -15px rgba(11, 25, 44, 0.08)',
+                        'gold-glow': '0 10px 25px -5px rgba(229, 169, 26, 0.35)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle scrollbars and transitions */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #0B192C;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-serif-board {
+            font-family: 'Fraunces', Georgia, serif;
+        }
+        .hero-grid-bg {
+            background-image: radial-gradient(rgba(229, 169, 26, 0.14) 1px, transparent 1px),
+                              linear-gradient(to bottom right, #0B192C 0%, #132540 100%);
+            background-size: 28px 28px, 100% 100%;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .tab-active {
+            background-color: #0B192C;
+            color: #FFFFFF;
+            border-color: #E5A91A;
+        }
+        .pill-selected {
+            background-color: #0B192C !important;
+            color: #FFFFFF !important;
+            border-color: #E5A91A !important;
+            box-shadow: 0 4px 12px rgba(11, 25, 44, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-900">
+
+    <!-- ===================================================================== -->
+    <!-- 1. STICKY TOP NAVIGATION BAR                                          -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Custom SVG Brand Logo + ISO Trust Badge -->
+                <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                    <!-- Geometric Circular/Target Emblem in Navy (#0B192C) & Amber Gold (#F59E0B) -->
+                    <svg class="w-11 h-11 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="24" cy="24" r="22" fill="#0B192C" stroke="#F59E0B" stroke-width="2"/>
+                        <circle cx="24" cy="24" r="14" stroke="#E5A91A" stroke-width="1.75" stroke-dasharray="6 3"/>
+                        <path d="M24 6V12M24 36V42M6 24H12M36 24H42" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="24" cy="24" r="6" fill="#F59E0B"/>
+                        <circle cx="24" cy="24" r="2.5" fill="#0B192C"/>
+                    </svg>
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-2">
+                            <span class="font-serif-board font-bold text-xl tracking-tight text-navy-900 leading-none">GCC Council</span>
+                            <span class="hidden xl:inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200">
+                                ISO 9001:2015 Ecosystem
+                            </span>
+                        </div>
+                        <span class="text-[11px] font-bold tracking-[0.2em] text-slate-600 uppercase mt-1">BY MENTORMYBOARD</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-slate-600">
+                    <a href="#why-council" class="hover:text-navy-900 transition-colors py-2">Why GCC Council</a>
+                    <a href="#growth-framework" class="hover:text-navy-900 transition-colors py-2">GROWTH™ Framework</a>
+                    <a href="#advisory-sprints" class="hover:text-navy-900 transition-colors py-2">Advisory Sprints</a>
+                    <a href="#maturity-diagnostic" class="hover:text-navy-900 transition-colors py-2 flex items-center gap-1.5">
+                        <span>Maturity Diagnostic</span>
+                        <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                    </a>
+                    <a href="#setup-models" class="hover:text-navy-900 transition-colors py-2">Setup Models</a>
+                    <a href="#council-leaders" class="hover:text-navy-900 transition-colors py-2">Council Leaders</a>
+                </nav>
+
+                <!-- Desktop Action Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="#maturity-diagnostic" class="px-4 py-2.5 rounded-lg text-xs font-bold text-navy-900 border border-navy-900/20 hover:border-navy-900 hover:bg-alabaster transition-all">
+                        Take 2-Min Diagnostic
+                    </a>
+                    <button onclick="openConsultationModal('General Partnership Inquiry')" class="px-5 py-2.5 rounded-lg text-xs font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 shadow-gold-glow transition-all cursor-pointer">
+                        Partner With Us
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-lg text-navy-900 hover:bg-alabaster border border-slate-200 focus:outline-none" aria-label="Toggle Menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#why-council" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-navy-900 hover:bg-alabaster">Why GCC Council</a>
+            <a href="#growth-framework" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-navy-900 hover:bg-alabaster">GROWTH™ Framework</a>
+            <a href="#advisory-sprints" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-navy-900 hover:bg-alabaster">Advisory Sprints</a>
+            <a href="#maturity-diagnostic" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-navy-900 hover:bg-alabaster">Maturity Diagnostic (Interactive)</a>
+            <a href="#setup-models" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-navy-900 hover:bg-alabaster">Setup & Cost Models</a>
+            <a href="#council-leaders" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-navy-900 hover:bg-alabaster">Council Leaders</a>
+            <div class="pt-3 flex flex-col gap-2.5 border-t border-slate-200">
+                <a href="#maturity-diagnostic" class="w-full text-center px-4 py-3 rounded-lg text-sm font-bold text-navy-900 border border-navy-900">
+                    Take 2-Min Diagnostic
+                </a>
+                <button onclick="openConsultationModal('General Partnership Inquiry')" class="w-full text-center px-4 py-3 rounded-lg text-sm font-bold bg-gold-600 text-navy-900">
+                    Partner With Us
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. HERO SECTION (Boardroom-Grade Value Proposition)                   -->
+    <!-- ===================================================================== -->
+    <section class="hero-grid-bg text-white relative overflow-hidden">
+        <!-- Decorative ambient glow -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-1/4 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-14 lg:pt-24 lg:pb-20 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Core Narrative -->
+                <div class="lg:col-span-7 space-y-7">
+                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-gold-500/40 text-gold-400 text-xs font-bold tracking-widest uppercase">
+                        <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+                        GOVERNANCE-LED GCC ADVISORY & SETUP PARTNERSHIP
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-[3.35rem] font-bold leading-[1.12] tracking-tight text-white">
+                        Build & Scale Your India GCC with <span class="text-gold-400 italic font-semibold">Boardroom Confidence</span>—Not Blind Spots.
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl font-normal">
+                        While setup vendors focus on real estate and seats, the <strong class="text-white font-semibold">GCC Council by MentorMyBoard</strong> brings 250+ years of collective boardroom, technology, and operating leadership to turn your capability centre into a governed, high-value enterprise engine.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#partner-consultation" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl text-sm font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 shadow-gold-glow transition-all">
+                            <span>Schedule a Partner Discovery Call</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                        </a>
+                        <a href="#maturity-diagnostic" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl text-sm font-bold text-white border border-white/25 hover:border-gold-400 hover:bg-white/5 transition-all">
+                            <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                            <span>Test Your GCC Maturity (Interactive)</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Executive Boardroom Architecture Card -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-2xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+                            <div>
+                                <p class="text-[11px] font-bold uppercase tracking-widest text-gold-400">THE BOARDROOM MANDATE</p>
+                                <h2 class="text-lg font-bold text-white mt-0.5">From Cost Arbitrage to Value Engine</h2>
+                            </div>
+                            <span class="px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-semibold">
+                                Fiduciary Shield
+                            </span>
+                        </div>
+
+                        <!-- Visual Pillar Matrix -->
+                        <div class="space-y-3.5">
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-navy-900/70 border border-white/10">
+                                <div class="w-8 h-8 rounded-lg bg-gold-500/20 text-gold-400 flex items-center justify-center font-serif-board font-bold shrink-0">01</div>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white font-sans">Eliminate "Paper Board" Exposure</h3>
+                                    <p class="text-xs text-slate-300 mt-1">Replace nominal statutory filings with chartered local steering committees, 4-level RACI matrices, and Section 166 compliance.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-navy-900/70 border border-white/10">
+                                <div class="w-8 h-8 rounded-lg bg-gold-500/20 text-gold-400 flex items-center justify-center font-serif-board font-bold shrink-0">02</div>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white font-sans">Mid-Market & PE-Backed Agility</h3>
+                                    <p class="text-xs text-slate-300 mt-1">Tailored blueprints for 25–300 FTE "Nano & Scaling GCCs" with Tier-2 city de-risking—without $300K Big 4 deck overhead.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-navy-900/70 border border-white/10">
+                                <div class="w-8 h-8 rounded-lg bg-gold-500/20 text-gold-400 flex items-center justify-center font-serif-board font-bold shrink-0">03</div>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white font-sans">Board-Ready AI & Green Compute FinOps</h3>
+                                    <p class="text-xs text-slate-300 mt-1">&lt;72-hr AI pilot approvals, &lt;60-sec kill-switches, DPDP/EU AI Act guardrails, and 15–25% cloud waste recovery.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+                            <span>Ideal for: <strong class="text-white">Global Boards, CXOs, PE Operating Partners</strong></span>
+                            <a href="#whitepaper" class="text-gold-400 hover:underline font-semibold">Read Paper →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Credibility Strip at Bottom of Hero -->
+            <div class="mt-14 pt-8 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 font-serif-board font-bold text-lg shrink-0">
+                        250+
+                    </div>
+                    <div>
+                        <div class="text-base font-bold text-white">250+ Years</div>
+                        <div class="text-xs text-slate-300">Combined Board & CXO Leadership</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 font-serif-board font-bold text-lg shrink-0">
+                        6×
+                    </div>
+                    <div>
+                        <div class="text-base font-bold text-white">GROWTH™ Framework</div>
+                        <div class="text-xs text-slate-300">6-Pillar Proprietary Governance Model</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <div>
+                        <div class="text-base font-bold text-white">ISO 9001:2015</div>
+                        <div class="text-xs text-slate-300">Backed by MentorMyBoard Ecosystem</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                    </div>
+                    <div>
+                        <div class="text-base font-bold text-white">Oct 2026 White Paper</div>
+                        <div class="text-xs text-slate-300">The Next-Generation GCC (56 Pages)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. THE "GOVERNANCE DEFICIT" & MARKET CONTEXT SECTION                  -->
+    <!-- ===================================================================== -->
+    <section id="why-council" class="py-20 lg:py-24 bg-alabaster border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-700">THE 2026 INFLECTION POINT</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-3">
+                    Capability Has Outrun Governance.
+                </h2>
+                <p class="text-slate-600 text-lg mt-4 leading-relaxed">
+                    India’s GCC economy is surging from <strong class="text-navy-900">$68B to $128B GVA by 2030</strong>. Yet while offshore centres manage mission-critical ledgers, clinical data, and autonomous AI, most parent boards govern them with yesterday’s back-office checklists.
+                </p>
+            </div>
+
+            <!-- Macro Momentum vs. Hidden Fiduciary Gaps -->
+            <div class="grid lg:grid-cols-12 gap-8 mb-12">
+                
+                <!-- Left: Macro Scale Card -->
+                <div class="lg:col-span-5 bg-white rounded-2xl p-8 border border-slate-200 shadow-executive flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-navy-900/5 text-navy-900 text-xs font-bold uppercase tracking-wider mb-5">
+                            India GCC Ecosystem Momentum
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy-900 mb-6">Unprecedented Strategic Velocity</h3>
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="p-4 rounded-xl bg-alabaster border border-slate-200">
+                                <div class="text-2xl sm:text-3xl font-serif-board font-bold text-navy-900">$128B</div>
+                                <div class="text-xs text-slate-600 mt-1 font-medium">Projected India GCC GVA by 2030 (up from $68B)</div>
+                            </div>
+                            <div class="p-4 rounded-xl bg-alabaster border border-slate-200">
+                                <div class="text-2xl sm:text-3xl font-serif-board font-bold text-navy-900">2,200+</div>
+                                <div class="text-xs text-slate-600 mt-1 font-medium">Active GCCs employing 2.8M+ specialists</div>
+                            </div>
+                            <div class="p-4 rounded-xl bg-alabaster border border-slate-200">
+                                <div class="text-2xl sm:text-3xl font-serif-board font-bold text-gold-700">83%</div>
+                                <div class="text-xs text-slate-600 mt-1 font-medium">Of GCCs actively scaling Generative AI</div>
+                            </div>
+                            <div class="p-4 rounded-xl bg-alabaster border border-slate-200">
+                                <div class="text-2xl sm:text-3xl font-serif-board font-bold text-gold-700">58%</div>
+                                <div class="text-xs text-slate-600 mt-1 font-medium">Building autonomous Agentic AI workflows</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-5 border-t border-slate-200 text-xs text-slate-600">
+                        <strong class="text-navy-900">87% of Indian GCCs</strong> now hold end-to-end ownership of global processes—making offshore disruption a direct parent balance-sheet risk.
+                    </div>
+                </div>
+
+                <!-- Right: The Governance Deficit (Value at Risk) -->
+                <div class="lg:col-span-7 bg-navy-900 text-white rounded-2xl p-8 shadow-executive relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-48 h-48 bg-gold-500/10 rounded-full blur-2xl pointer-events-none"></div>
+                    
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-red-500/15 text-red-300 border border-red-500/30 text-xs font-bold uppercase tracking-wider mb-5">
+                        The Governance & Fiduciary Deficit
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-6">Where Unprotected GCCs Bleed Margin & Expose Boards</h3>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-navy-800/90 border border-white/10">
+                            <div class="flex items-baseline justify-between">
+                                <span class="text-3xl font-serif-board font-bold text-gold-400">10–11%</span>
+                                <span class="text-[11px] uppercase font-bold text-slate-400">Strategic Maturity</span>
+                            </div>
+                            <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                                Only 10–11% of GCCs reach true strategic maturity; nearly 90% stall in execution traps due to HQ decision bottlenecks.
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-navy-800/90 border border-white/10">
+                            <div class="flex items-baseline justify-between">
+                                <span class="text-3xl font-serif-board font-bold text-gold-400">Only 12%</span>
+                                <span class="text-[11px] uppercase font-bold text-slate-400">AI Strategy Voice</span>
+                            </div>
+                            <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                                Despite massive GenAI deployment, only 12% shape enterprise AI strategy—leaving Shadow AI & model hallucinations unchecked.
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-navy-800/90 border border-white/10">
+                            <div class="flex items-baseline justify-between">
+                                <span class="text-3xl font-serif-board font-bold text-gold-400">Only 7%</span>
+                                <span class="text-[11px] uppercase font-bold text-slate-400">Cyber CoE</span>
+                            </div>
+                            <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                                Just 7% operate a fully embedded Cybersecurity CoE, exposing cross-border IP and sensitive data under India’s DPDP Act.
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-navy-800/90 border border-white/10">
+                            <div class="flex items-baseline justify-between">
+                                <span class="text-3xl font-serif-board font-bold text-gold-400">15–25%</span>
+                                <span class="text-[11px] uppercase font-bold text-slate-400">Waste & Churn</span>
+                            </div>
+                            <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                                18–22% technical attrition in saturated Tier-1 hubs plus 15–25% unmonitored cloud/AI compute waste silently erode ROI.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- THE DEPENDENCY TEST CALLOUT CARD -->
+            <div class="bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 rounded-2xl p-8 sm:p-10 border-l-4 border-gold-500 shadow-executive text-white mb-16">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div class="space-y-2 max-w-4xl">
+                        <div class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">THE BOARDROOM LITMUS TEST · THE DEPENDENCY TEST</div>
+                        <blockquote class="font-serif-board text-xl sm:text-2xl lg:text-[1.65rem] italic leading-snug text-white">
+                            “If your India GCC became unavailable tomorrow, what would the enterprise be unable to do—and who is accountable for that risk?”
+                        </blockquote>
+                        <p class="text-sm text-slate-300 pt-1">
+                            Governance maturity cannot be measured by headcount alone—it must be weighted by <strong class="text-white">Enterprise Dependency</strong> (Capability × Criticality × Complexity × Risk).
+                        </p>
+                    </div>
+                    <div class="shrink-0">
+                        <a href="#maturity-diagnostic" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-xs font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 transition-all">
+                            Score Your Dependency Risk →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INTERACTIVE COMPARISON TABLE: Why Enterprises Choose GCC Council -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-executive overflow-hidden">
+                <div class="p-6 sm:p-8 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-700">THE UNCONTESTED WHITE SPACE</span>
+                        <h3 class="text-2xl font-bold text-navy-900 mt-1">Why Enterprises & PE Firms Choose GCC Council</h3>
+                    </div>
+                    <span class="text-xs font-semibold text-slate-600 bg-alabaster px-3.5 py-2 rounded-lg border border-slate-200">
+                        Independent Governance Overlay + Setup Blueprinting
+                    </span>
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-alabaster border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-600">
+                                <th class="py-4 px-6 w-1/4">Evaluation Dimension</th>
+                                <th class="py-4 px-6 w-1/4">Big 4 Consultancies<br><span class="font-normal normal-case text-slate-500">(EY, Deloitte, PwC, KPMG)</span></th>
+                                <th class="py-4 px-6 w-1/4">Setup & Real Estate Accelerators<br><span class="font-normal normal-case text-slate-500">(ANSR, Alcor, Managed Spaces)</span></th>
+                                <th class="py-4 px-6 w-1/4 bg-navy-900 text-gold-400">GCC Council by MentorMyBoard<br><span class="font-normal normal-case text-slate-300">(Boardroom & Execution Partner)</span></th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-sm">
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-navy-900">Strategic Focus</td>
+                                <td class="py-4 px-6 text-slate-600">Upstream tax, legal entity registration & multi-year Global 2000 strategy decks.</td>
+                                <td class="py-4 px-6 text-slate-600">Workspace leasing, seat subscriptions, payroll & mass recruitment execution.</td>
+                                <td class="py-4 px-6 bg-amber-50/40 font-semibold text-navy-900">End-to-end outcome ownership, RACI decision-rights & board-integrated value creation.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-navy-900">Mid-Market & PE Agility</td>
+                                <td class="py-4 px-6 text-slate-600">Prohibitive fees ($150K–$300K+); slow, theoretical 6-month assessments.</td>
+                                <td class="py-4 px-6 text-slate-600">Optimized for 500+ FTE scale; EOR models lack long-term corporate governance.</td>
+                                <td class="py-4 px-6 bg-amber-50/40 font-semibold text-navy-900">Purpose-built for 25–300 FTE "Nano & Scaling GCCs" + Tier-2 city de-risking.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-navy-900">Parent-Board Fiduciary Shield</td>
+                                <td class="py-4 px-6 text-slate-600">Statutory audit & tax compliance templates; minimal ongoing board coaching.</td>
+                                <td class="py-4 px-6 text-slate-600"><span class="text-red-600 font-semibold">Does not provide</span> independent parent-board governance or RACI oversight.</td>
+                                <td class="py-4 px-6 bg-amber-50/40 font-semibold text-navy-900">Eliminates "Paper Boards"; places certified Independent Directors via BoardOpp.</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-navy-900">AI, Cyber & ESG Governance</td>
+                                <td class="py-4 px-6 text-slate-600">Generic global compliance frameworks requiring costly software licenses.</td>
+                                <td class="py-4 px-6 text-slate-600">Basic IT/network provisioning; no Model Risk Management or FinOps controls.</td>
+                                <td class="py-4 px-6 bg-amber-50/40 font-semibold text-navy-900">&lt;72-hr AI pilot approvals, &lt;60-sec kill-switches & Green Compute FinOps (15–25% savings).</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-navy-900">Cost & Engagement Speed</td>
+                                <td class="py-4 px-6 text-slate-600">High retainer overhead; junior analyst delivery teams.</td>
+                                <td class="py-4 px-6 text-slate-600">Per-seat monthly markups (14–22% BOT/management margin leakage).</td>
+                                <td class="py-4 px-6 bg-amber-50/40 font-semibold text-navy-900">Fixed-scope 3-to-12 week sprints led directly by 250+ yrs of veteran CXOs & Directors.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. THE PROPRIETARY GROWTH™ FRAMEWORK (Interactive 6-Pillar Tabs)      -->
+    <!-- ===================================================================== -->
+    <section id="growth-framework" class="py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-700">PROPRIETARY BOARDROOM OPERATING SYSTEM</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-3">
+                    The GROWTH™ Framework
+                </h2>
+                <p class="text-slate-600 text-lg mt-4">
+                    Six interconnected imperatives designed to transition your Global Capability Centre from a transactional support outpost into an accountable enterprise value engine.
+                </p>
+            </div>
+
+            <!-- 6 Interactive Pillar Tab Buttons -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-8" role="tablist">
+                <button onclick="selectGrowthPillar('G')" id="tab-G" class="growth-tab tab-active p-4 rounded-xl border-2 border-slate-200 text-left transition-all cursor-pointer focus:outline-none">
+                    <div class="text-2xl font-serif-board font-bold text-gold-500">G</div>
+                    <div class="text-xs font-bold uppercase tracking-wider mt-1">Governance</div>
+                    <div class="text-[11px] opacity-75 mt-0.5">&amp; Board Lens</div>
+                </button>
+                <button onclick="selectGrowthPillar('R')" id="tab-R" class="growth-tab bg-alabaster text-navy-900 hover:border-navy-900/40 p-4 rounded-xl border-2 border-slate-200 text-left transition-all cursor-pointer focus:outline-none">
+                    <div class="text-2xl font-serif-board font-bold text-gold-600">R</div>
+                    <div class="text-xs font-bold uppercase tracking-wider mt-1">Risk &amp;</div>
+                    <div class="text-[11px] opacity-75 mt-0.5">Resilience</div>
+                </button>
+                <button onclick="selectGrowthPillar('O')" id="tab-O" class="growth-tab bg-alabaster text-navy-900 hover:border-navy-900/40 p-4 rounded-xl border-2 border-slate-200 text-left transition-all cursor-pointer focus:outline-none">
+                    <div class="text-2xl font-serif-board font-bold text-gold-600">O</div>
+                    <div class="text-xs font-bold uppercase tracking-wider mt-1">Operating</div>
+                    <div class="text-[11px] opacity-75 mt-0.5">Model &amp; Scale</div>
+                </button>
+                <button onclick="selectGrowthPillar('W')" id="tab-W" class="growth-tab bg-alabaster text-navy-900 hover:border-navy-900/40 p-4 rounded-xl border-2 border-slate-200 text-left transition-all cursor-pointer focus:outline-none">
+                    <div class="text-2xl font-serif-board font-bold text-gold-600">W</div>
+                    <div class="text-xs font-bold uppercase tracking-wider mt-1">Workforce</div>
+                    <div class="text-[11px] opacity-75 mt-0.5">&amp; Leadership</div>
+                </button>
+                <button onclick="selectGrowthPillar('T')" id="tab-T" class="growth-tab bg-alabaster text-navy-900 hover:border-navy-900/40 p-4 rounded-xl border-2 border-slate-200 text-left transition-all cursor-pointer focus:outline-none">
+                    <div class="text-2xl font-serif-board font-bold text-gold-600">T</div>
+                    <div class="text-xs font-bold uppercase tracking-wider mt-1">Technology</div>
+                    <div class="text-[11px] opacity-75 mt-0.5">&amp; AI Governance</div>
+                </button>
+                <button onclick="selectGrowthPillar('H')" id="tab-H" class="growth-tab bg-alabaster text-navy-900 hover:border-navy-900/40 p-4 rounded-xl border-2 border-slate-200 text-left transition-all cursor-pointer focus:outline-none">
+                    <div class="text-2xl font-serif-board font-bold text-gold-600">H</div>
+                    <div class="text-xs font-bold uppercase tracking-wider mt-1">Human-Centric</div>
+                    <div class="text-[11px] opacity-75 mt-0.5">ESG &amp; FinOps</div>
+                </button>
+            </div>
+
+            <!-- Dynamic Pillar Detail Panel -->
+            <div id="growth-pillar-content" class="bg-alabaster rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-executive transition-all">
+                <!-- Populated dynamically via JS on load & tab click -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. COMMERCIAL ADVISORY SPRINTS & PARTNERSHIP MENU                     -->
+    <!-- ===================================================================== -->
+    <section id="advisory-sprints" class="py-20 lg:py-24 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">PRODUCTIZED ENGAGEMENT MODULES</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-3">
+                    Fixed-Scope Advisory Sprints. Measurable Board ROI.
+                </h2>
+                <p class="text-slate-300 text-lg mt-4">
+                    Clients buy structured outcomes—not open-ended consulting hours. Select a targeted sprint to de-risk setup, establish decision rights, or safeguard AI and cloud spend.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Sprint 1 -->
+                <div class="bg-navy-800/90 rounded-2xl p-7 border border-white/10 hover:border-gold-500/60 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-400 border border-gold-500/30">
+                                3-Week Rapid Audit
+                            </span>
+                            <span class="text-xs font-semibold text-slate-400">Pillar G &amp; O</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white leading-snug">
+                            1. GCC Board Dependency &amp; RACI Audit
+                        </h3>
+                        <p class="text-xs font-semibold text-gold-400 uppercase tracking-wider mt-2">
+                            Buyer: Parent Boards &amp; Audit Committees
+                        </p>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            Eliminates "paper board" ambiguity by mapping critical enterprise dependencies, establishing a 4-level RACI delegation matrix, and deploying an Enterprise Dependency Dashboard.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-white/10">
+                        <button onclick="selectServiceAndScroll('3-Week GCC Board Dependency & RACI Audit')" class="w-full py-3 px-4 rounded-xl text-xs font-bold bg-white/10 hover:bg-gold-600 text-white hover:text-navy-900 transition-all cursor-pointer">
+                            Request Scope &amp; Proposal →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sprint 2 -->
+                <div class="bg-navy-800/90 rounded-2xl p-7 border border-white/10 hover:border-gold-500/60 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-400 border border-gold-500/30">
+                                Setup &amp; TOM Blueprint
+                            </span>
+                            <span class="text-xs font-semibold text-slate-400">Pillar O &amp; R</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white leading-snug">
+                            2. GCC Setup, Structuring &amp; Operating Model Blueprint
+                        </h3>
+                        <p class="text-xs font-semibold text-gold-400 uppercase tracking-wider mt-2">
+                            Buyer: New Entrants, Mid-Market &amp; PE-Backed Firms
+                        </p>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            36–60 month TCO modeling (Captive vs. BOT vs. GCCaaS), Tier-1 Hub + Tier-2 Spoke location de-risking, OECD DEMPE transfer pricing guardrails, and vendor contract negotiation.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-white/10">
+                        <button onclick="selectServiceAndScroll('GCC Setup, Structuring & Operating Model Blueprint')" class="w-full py-3 px-4 rounded-xl text-xs font-bold bg-white/10 hover:bg-gold-600 text-white hover:text-navy-900 transition-all cursor-pointer">
+                            Request Scope &amp; Proposal →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sprint 3 -->
+                <div class="bg-navy-800/90 rounded-2xl p-7 border border-white/10 hover:border-gold-500/60 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-400 border border-gold-500/30">
+                                6-Week Transformation
+                            </span>
+                            <span class="text-xs font-semibold text-slate-400">Pillar T &amp; R</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white leading-snug">
+                            3. AI Governance &amp; Agentic Red-Teaming Sprint
+                        </h3>
+                        <p class="text-xs font-semibold text-gold-400 uppercase tracking-wider mt-2">
+                            Buyer: GCC MDs, CISOs &amp; Heads of AI
+                        </p>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            Implements &lt;72-hr local pilot approval workflows, &lt;60-sec emergency kill-switches, Human-in-the-Loop (HITL) controls, Zero-Data-Retention LLM boundaries, and DPDP/EU AI Act readiness.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-white/10">
+                        <button onclick="selectServiceAndScroll('6-Week AI Governance & Agentic Red-Teaming Sprint')" class="w-full py-3 px-4 rounded-xl text-xs font-bold bg-white/10 hover:bg-gold-600 text-white hover:text-navy-900 transition-all cursor-pointer">
+                            Request Scope &amp; Proposal →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sprint 4 -->
+                <div class="bg-navy-800/90 rounded-2xl p-7 border border-white/10 hover:border-gold-500/60 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-400 border border-gold-500/30">
+                                90-Day FinOps &amp; ESG
+                            </span>
+                            <span class="text-xs font-semibold text-slate-400">Pillar H &amp; T</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white leading-snug">
+                            4. Green Compute FinOps &amp; BRSR/ESG Sprint
+                        </h3>
+                        <p class="text-xs font-semibold text-gold-400 uppercase tracking-wider mt-2">
+                            Buyer: GCC MDs, CTOs &amp; Chief Sustainability Officers
+                        </p>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            Cuts 15–25% of idle cloud/AI compute spend while building automated Scope 2/3 telemetry and pre-assurance dossiers aligned with SEBI BRSR Core, EU CSRD, and ISO 14064-3—without costly software.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-white/10">
+                        <button onclick="selectServiceAndScroll('90-Day Green Compute FinOps & BRSR/ESG Sprint')" class="w-full py-3 px-4 rounded-xl text-xs font-bold bg-white/10 hover:bg-gold-600 text-white hover:text-navy-900 transition-all cursor-pointer">
+                            Request Scope &amp; Proposal →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sprint 5 -->
+                <div class="bg-navy-800/90 rounded-2xl p-7 border border-gold-500/40 hover:border-gold-400 transition-all flex flex-col justify-between md:col-span-2 lg:col-span-2">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-gold-600 text-navy-900">
+                                BoardOpp &amp; BoardEdu Ecosystem
+                            </span>
+                            <span class="text-xs font-semibold text-gold-400">Pillar G &amp; W</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white leading-snug">
+                            5. Independent Directorship Placement &amp; GCC MD Board Mentoring
+                        </h3>
+                        <p class="text-xs font-semibold text-gold-400 uppercase tracking-wider mt-2">
+                            Buyer: Global Parent Boards, Local Entity Boards &amp; Newly Appointed GCC Site Heads
+                        </p>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            Appoint certified, GCC-experienced Independent Directors from MentorMyBoard’s vetted network to chair your Indian subsidiary board or Local Steering Committee—paired with 1-on-1 boardroom mentoring to elevate your India GCC Head into a global enterprise executive.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row gap-3">
+                        <button onclick="selectServiceAndScroll('Independent Directorship & MD Board Mentoring')" class="flex-1 py-3 px-5 rounded-xl text-xs font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 transition-all cursor-pointer">
+                            Request Board Placement &amp; Mentoring Proposal →
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. INTERACTIVE GCC GOVERNANCE MATURITY DIAGNOSTIC (Lead-Gen Tool)     -->
+    <!-- ===================================================================== -->
+    <section id="maturity-diagnostic" class="py-20 lg:py-24 bg-alabaster border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-700">2-MINUTE INTERACTIVE SELF-ASSESSMENT</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-3">
+                    GCC Governance Maturity Diagnostic
+                </h2>
+                <p class="text-slate-600 text-lg mt-4">
+                    Rate your current or planned India GCC across the 6 GROWTH™ pillars (1 = Ad-Hoc / Nominal, 5 = Board-Integrated Excellence) to benchmark your maturity level and uncover hidden blind spots.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Left 7 Columns: 6 Interactive Pillar Questions -->
+                <div class="lg:col-span-7 space-y-4" id="diagnostic-questions-container">
+                    <!-- Rendered dynamically via JS -->
+                </div>
+
+                <!-- Right 5 Columns: Live Maturity Gauge & Tailored Recommendations -->
+                <div class="lg:col-span-5 lg:sticky lg:top-24 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-executive">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-slate-500">LIVE MATURITY TELEMETRY</span>
+                            <h3 class="text-lg font-bold text-navy-900 mt-0.5">5-Level Governance Index</h3>
+                        </div>
+                        <div class="text-right">
+                            <span id="diag-total-score" class="text-3xl font-serif-board font-bold text-navy-900">12</span>
+                            <span class="text-sm font-bold text-slate-400">/ 30</span>
+                        </div>
+                    </div>
+
+                    <!-- Maturity Level Badge & Progress Bar -->
+                    <div class="p-4 rounded-xl bg-navy-900 text-white mb-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span id="diag-level-badge" class="px-2.5 py-0.5 rounded text-xs font-bold bg-gold-500 text-navy-900">
+                                LEVEL 2
+                            </span>
+                            <span id="diag-level-percent" class="text-xs font-semibold text-gold-400">40% Maturity</span>
+                        </div>
+                        <h4 id="diag-level-title" class="text-lg font-bold text-white">Operational Governance (Sprint SLAs)</h4>
+                        <p id="diag-level-desc" class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                            Oversight is confined to transactional IT tickets, headcount tracking, and operational SLAs while strategic decision rights remain bottlenecked at overseas HQ.
+                        </p>
+                        <div class="w-full bg-navy-700 h-2 rounded-full mt-4 overflow-hidden">
+                            <div id="diag-progress-bar" class="bg-gold-500 h-2 rounded-full transition-all duration-300" style="width: 40%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Pillar-by-Pillar Mini Bars -->
+                    <div class="mb-6">
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Pillar Strength &amp; Vulnerability Profile</div>
+                        <div id="diag-pillar-bars" class="space-y-2.5">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Tailored Recommendation Box -->
+                    <div class="p-4 rounded-xl bg-amber-50 border border-amber-200 mb-6">
+                        <div class="text-xs font-bold text-amber-900 uppercase tracking-wider">Priority Council Recommendation</div>
+                        <p id="diag-recommendation" class="text-xs text-amber-950 mt-1 leading-relaxed font-medium">
+                            Deploy a 3-Week GCC Board Dependency &amp; RACI Audit to eliminate HQ approval loops and establish chartered local steering governance.
+                        </p>
+                    </div>
+
+                    <button onclick="openDiagnosticLeadModal()" class="w-full py-3.5 px-5 rounded-xl text-sm font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 shadow-gold-glow transition-all cursor-pointer flex items-center justify-center gap-2">
+                        <span>Email My Full Diagnostic &amp; Book Review</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. INTERACTIVE GCC ESTABLISHMENT & COST MODEL EXPLORER                -->
+    <!-- ===================================================================== -->
+    <section id="setup-models" class="py-20 lg:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-700">COMMERCIAL &amp; DELIVERY ARCHITECTURES</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-3">
+                    GCC Establishment &amp; Cost Model Explorer
+                </h2>
+                <p class="text-slate-600 text-lg mt-4">
+                    Compare all six India GCC entry and scaling architectures across CapEx, OpEx, timeline, and how the GCC Council protects your parent board in every structure.
+                </p>
+            </div>
+
+            <!-- 6 Model Selector Pills -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-10" id="model-selector-buttons">
+                <button onclick="selectSetupModel('captive')" id="model-btn-captive" class="model-btn px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-navy-900 text-white border border-gold-500 transition-all cursor-pointer">
+                    1. Fully Captive
+                </button>
+                <button onclick="selectSetupModel('bot')" id="model-btn-bot" class="model-btn px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-alabaster text-navy-900 border border-slate-200 hover:border-navy-900 transition-all cursor-pointer">
+                    2. Build-Operate-Transfer (BOT)
+                </button>
+                <button onclick="selectSetupModel('gccaas')" id="model-btn-gccaas" class="model-btn px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-alabaster text-navy-900 border border-slate-200 hover:border-navy-900 transition-all cursor-pointer">
+                    3. GCC-as-a-Service (GCCaaS)
+                </button>
+                <button onclick="selectSetupModel('eor')" id="model-btn-eor" class="model-btn px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-alabaster text-navy-900 border border-slate-200 hover:border-navy-900 transition-all cursor-pointer">
+                    4. Employer of Record (EOR)
+                </button>
+                <button onclick="selectSetupModel('payg')" id="model-btn-payg" class="model-btn px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-alabaster text-navy-900 border border-slate-200 hover:border-navy-900 transition-all cursor-pointer">
+                    5. Pay-As-You-Go (Flex-GCC)
+                </button>
+                <button onclick="selectSetupModel('jv')" id="model-btn-jv" class="model-btn px-5 py-3 rounded-xl text-xs sm:text-sm font-bold bg-alabaster text-navy-900 border border-slate-200 hover:border-navy-900 transition-all cursor-pointer">
+                    6. Joint Venture (JV)
+                </button>
+            </div>
+
+            <!-- Model Detail Display Card -->
+            <div id="setup-model-panel" class="bg-alabaster rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-executive">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. FLAGSHIP WHITE PAPER & THOUGHT LEADERSHIP SHOWCASE                 -->
+    <!-- ===================================================================== -->
+    <section id="whitepaper" class="py-20 bg-alabaster border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-navy-900 rounded-3xl p-8 sm:p-12 lg:p-14 text-white shadow-executive relative overflow-hidden">
+                <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-gold-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="grid lg:grid-cols-12 gap-10 items-center relative z-10">
+                    
+                    <!-- Left: Publication Visual Cover -->
+                    <div class="lg:col-span-4 flex justify-center">
+                        <div class="w-full max-w-[290px] aspect-[3/4] rounded-2xl bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 border-2 border-gold-500/50 p-6 flex flex-col justify-between shadow-2xl relative">
+                            <div class="flex items-center justify-between">
+                                <span class="text-[10px] font-bold tracking-[0.25em] text-gold-400 uppercase">WHITE PAPER</span>
+                                <span class="text-[10px] font-bold text-slate-400">OCT 2026</span>
+                            </div>
+
+                            <div class="my-auto py-4">
+                                <div class="w-10 h-1 bg-gold-500 mb-4"></div>
+                                <h3 class="text-2xl font-serif-board font-bold text-white leading-tight">
+                                    The Next-Generation GCC
+                                </h3>
+                                <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+                                    Six Imperatives Shaping the Future of Global Capability Centres — An Independent Director Dialogue
+                                </p>
+                            </div>
+
+                            <div class="pt-4 border-t border-white/15 flex items-center justify-between">
+                                <div>
+                                    <div class="text-[10px] font-bold tracking-widest text-gold-400 uppercase">G R O W T H™</div>
+                                    <div class="text-[10px] text-slate-400">MMB GCC Council · 56 Pages</div>
+                                </div>
+                                <div class="w-8 h-8 rounded-full bg-gold-500/20 border border-gold-500/40 flex items-center justify-center text-gold-400 text-xs font-bold">
+                                    MMB
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Executive Takeaways & Request Form Trigger -->
+                    <div class="lg:col-span-8 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 text-gold-400 border border-gold-500/30 text-xs font-bold uppercase tracking-wider">
+                            Flagship Council Research · 56 Pages
+                        </div>
+
+                        <h2 class="text-3xl sm:text-4xl font-bold text-white leading-tight">
+                            The Next-Generation GCC: Six Imperatives Shaping the Future of Global Capability Centres
+                        </h2>
+
+                        <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                            Authored by eleven Independent Directors, Company Secretaries, and veteran CXOs of the MentorMyBoard GCC Council, this definitive boardroom playbook bridges corporate governance with offshore execution realities.
+                        </p>
+
+                        <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                            <div class="p-4 rounded-xl bg-navy-800/80 border border-white/10">
+                                <div class="text-gold-400 font-bold text-sm">Boardroom Playbook</div>
+                                <p class="text-xs text-slate-300 mt-1">15 board discovery questions across Governance, AI, Risk &amp; ESG.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-navy-800/80 border border-white/10">
+                                <div class="text-gold-400 font-bold text-sm">5-Level Maturity Index</div>
+                                <p class="text-xs text-slate-300 mt-1">Actionable diagnostic rubrics from Statutory Compliance to Value Engine.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-navy-800/80 border border-white/10">
+                                <div class="text-gold-400 font-bold text-sm">2035 Horizon Roadmap</div>
+                                <p class="text-xs text-slate-300 mt-1">Navigating IP creation, OECD DEMPE rules &amp; market-facing revenue hubs.</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 flex flex-col sm:flex-row gap-4">
+                            <button onclick="openWhitepaperModal()" class="px-7 py-4 rounded-xl text-sm font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 shadow-gold-glow transition-all cursor-pointer inline-flex items-center justify-center gap-2">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                                <span>Download Executive Summary / Request Full White Paper</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 9. THE COUNCIL LEADERSHIP DIRECTORY (All 11 Council Leaders)          -->
+    <!-- ===================================================================== -->
+    <section id="council-leaders" class="py-20 lg:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-700">250+ YEARS OF COLLECTIVE LEADERSHIP</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-3">
+                    The GCC Council Leadership
+                </h2>
+                <p class="text-slate-600 text-lg mt-4">
+                    Eleven Independent Directors, Company Secretaries, and seasoned GCC builders bringing practitioner-led governance to your India capability strategy.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="council-directory-grid">
+                <!-- Rendered cleanly via JS for all 11 members -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 10. PARTNER CONVERSION & CONSULTATION SECTION                         -->
+    <!-- ===================================================================== -->
+    <section id="partner-consultation" class="py-20 lg:py-24 bg-alabaster">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left Column: Direct Partnership Pitch & Contact Details -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-700">ENGAGE THE GCC COUNCIL</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
+                        Partner With Us to Build a Governed, Future-Ready GCC.
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Whether you are a global enterprise launching your first India hub, a PE operating partner de-risking a 50-person portfolio GCC, or a parent board seeking independent AI and risk telemetry—our Council delivers structured, practitioner-led execution.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Direct Council Desk</div>
+                                <a href="mailto:info@mentormyboard.com" class="text-base font-bold text-navy-900 hover:text-gold-700">info@mentormyboard.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Executive Hotline</div>
+                                <a href="tel:+917304145928" class="text-base font-bold text-navy-900 hover:text-gold-700">+91 73041 45928</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-500">MentorMyBoard Ecosystem</div>
+                                <a href="https://mentormyboard.com" target="_blank" rel="noopener noreferrer" class="text-base font-bold text-navy-900 hover:text-gold-700">mentormyboard.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-white border border-slate-200">
+                        <div class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-1">Confidentiality Guarantee</div>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            All partnership inquiries and diagnostic submissions are reviewed directly by senior Council Principals under strict mutual non-disclosure protocols.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: High-Converting Inquiry Form -->
+                <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-executive">
+                    <form id="partner-inquiry-form" onsubmit="handlePartnerSubmit(event)" class="space-y-5">
+                        <div class="border-b border-slate-200 pb-4 mb-2">
+                            <h3 class="text-xl font-bold text-navy-900">Schedule a Partner Discovery Call</h3>
+                            <p class="text-xs text-slate-600 mt-1">Share your GCC mandate and a Council Lead will respond within 1 business day.</p>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="lead-name" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Full Name *</label>
+                                <input type="text" id="lead-name" required placeholder="e.g., Sarah Jenkins" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-900 bg-alabaster/50">
+                            </div>
+                            <div>
+                                <label for="lead-email" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Work Email *</label>
+                                <input type="email" id="lead-email" required placeholder="sarah@enterprise.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-900 bg-alabaster/50">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="lead-company" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Company / Fund Name *</label>
+                                <input type="text" id="lead-company" required placeholder="e.g., Apex Global Holdings" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-900 bg-alabaster/50">
+                            </div>
+                            <div>
+                                <label for="lead-role" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Your Role *</label>
+                                <select id="lead-role" required class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-900 bg-alabaster/50">
+                                    <option value="Board Director / Audit Committee">Board Director / Audit Committee</option>
+                                    <option value="CEO / Founder">CEO / Founder</option>
+                                    <option value="CFO / General Counsel">CFO / General Counsel</option>
+                                    <option value="GCC Managing Director / Country Head">GCC Managing Director / Country Head</option>
+                                    <option value="PE Operating Partner / Investor">PE Operating Partner / Investor</option>
+                                    <option value="CIO / CTO / CISO">CIO / CTO / CISO</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="lead-stage" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Current GCC Stage *</label>
+                                <select id="lead-stage" required class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-900 bg-alabaster/50">
+                                    <option value="Exploring India Entry (New Setup)">Exploring India Entry (New Setup)</option>
+                                    <option value="Scaling Mid-Market / Nano-GCC (25–300 FTEs)">Scaling Mid-Market / Nano-GCC (25–300 FTEs)</option>
+                                    <option value="Mature Enterprise GCC (300+ FTEs)">Mature Enterprise GCC (300+ FTEs)</option>
+                                    <option value="Transitioning BOT / EOR to Captive">Transitioning BOT / EOR to Captive</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="lead-interest" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Area of Interest *</label>
+                                <select id="lead-interest" required class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-900 bg-alabaster/50">
+                                    <option value="General Partnership Inquiry">General GCC Setup &amp; Governance Partnership</option>
+                                    <option value="3-Week GCC Board Dependency & RACI Audit">3-Week GCC Board Dependency &amp; RACI Audit</option>
+                                    <option value="GCC Setup, Structuring & Operating Model Blueprint">GCC Setup, Structuring &amp; Operating Model Blueprint</option>
+                                    <option value="6-Week AI Governance & Agentic Red-Teaming Sprint">6-Week AI Governance &amp; Agentic Red-Teaming Sprint</option>
+                                    <option value="90-Day Green Compute FinOps & BRSR/ESG Sprint">90-Day Green Compute FinOps &amp; BRSR/ESG Sprint</option>
+                                    <option value="Independent Directorship & MD Board Mentoring">Independent Directorship &amp; MD Board Mentoring</option>
+                                    <option value="Full Maturity Diagnostic Review">Full Maturity Diagnostic Review</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="lead-message" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Mandate Context &amp; Objectives</label>
+                            <textarea id="lead-message" rows="3" placeholder="Briefly describe your target timeline, team size, or governance priorities..." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-900 bg-alabaster/50"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 px-6 rounded-xl text-sm font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 shadow-gold-glow transition-all cursor-pointer">
+                            Submit Partnership Inquiry
+                        </button>
+                    </form>
+
+                    <!-- Instant Confirmation State -->
+                    <div id="partner-inquiry-success" class="hidden text-center py-10 space-y-4">
+                        <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy-900">Partnership Inquiry Received</h3>
+                        <p id="success-summary-text" class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+                            Thank you. A senior Principal from the MentorMyBoard GCC Council will review your brief and reach out within 24 hours.
+                        </p>
+                        <button onclick="resetPartnerForm()" class="mt-4 px-5 py-2.5 rounded-lg text-xs font-bold border border-slate-200 text-navy-900 hover:bg-alabaster cursor-pointer">
+                            Submit Another Inquiry
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- FOOTER                                                                -->
+    <!-- ===================================================================== -->
+    <footer class="bg-navy-950 text-slate-300 pt-16 pb-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Brand & Mission -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-10 h-10 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <circle cx="24" cy="24" r="22" fill="#0B192C" stroke="#F59E0B" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="14" stroke="#E5A91A" stroke-width="1.75" stroke-dasharray="6 3"/>
+                            <path d="M24 6V12M24 36V42M6 24H12M36 24H42" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="24" cy="24" r="6" fill="#F59E0B"/>
+                            <circle cx="24" cy="24" r="2.5" fill="#0B192C"/>
+                        </svg>
+                        <div>
+                            <div class="font-serif-board font-bold text-xl text-white leading-none">GCC Council</div>
+                            <div class="text-[11px] font-bold tracking-[0.2em] text-gold-400 uppercase mt-1">BY MENTORMYBOARD</div>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+                        India’s board effectiveness ecosystem bringing independent director oversight, GROWTH™ governance frameworks, and practitioner-led setup execution to Global Capability Centres.
+                    </p>
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-semibold text-gold-400">
+                        ISO 9001:2015 Certified Ecosystem · One Ecosystem. Infinite Possibilities.
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-white">Council Practice</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="#why-council" class="hover:text-gold-400 transition-colors">The Governance Deficit</a></li>
+                        <li><a href="#growth-framework" class="hover:text-gold-400 transition-colors">GROWTH™ Framework</a></li>
+                        <li><a href="#advisory-sprints" class="hover:text-gold-400 transition-colors">Fixed-Scope Advisory Sprints</a></li>
+                        <li><a href="#maturity-diagnostic" class="hover:text-gold-400 transition-colors">5-Level Maturity Diagnostic</a></li>
+                        <li><a href="#setup-models" class="hover:text-gold-400 transition-colors">GCC Setup &amp; Cost Models</a></li>
+                        <li><a href="#council-leaders" class="hover:text-gold-400 transition-colors">Council Leadership Directory</a></li>
+                    </ul>
+                </div>
+
+                <!-- MentorMyBoard Ecosystem Verticals -->
+                <div class="lg:col-span-4 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-white">MentorMyBoard Ecosystem</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li>
+                            <strong class="text-white">MMB Consulting:</strong> GCC Governance Audits, IPO Readiness &amp; Growth Advisory
+                        </li>
+                        <li>
+                            <strong class="text-white">MMB BoardOpp:</strong> Certified Independent Director Placement for GCC Entities
+                        </li>
+                        <li>
+                            <strong class="text-white">MMB BoardEdu:</strong> Continuous Executive &amp; Boardroom Governance Learning
+                        </li>
+                        <li>
+                            <strong class="text-white">MMB Communities:</strong> Curated CXO &amp; Director Circles (WOMB Circle &amp; TULIP)
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <div>© 2026 MentorMyBoard (MMB) · GCC Council. All rights reserved.</div>
+                <div>info@mentormyboard.com · +91 73041 45928 · mentormyboard.com</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- WHITE PAPER DOWNLOAD MODAL                                            -->
+    <!-- ===================================================================== -->
+    <div id="whitepaper-modal" class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative">
+            <button onclick="closeWhitepaperModal()" class="absolute top-5 right-5 text-slate-400 hover:text-navy-900 p-1 cursor-pointer" aria-label="Close modal">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <div id="wp-form-container">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-700">OCTOBER 2026 FLAGSHIP PUBLICATION</span>
+                <h3 class="text-2xl font-bold text-navy-900 mt-1">Request "The Next-Generation GCC" White Paper</h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                    Receive the Executive Summary immediately and request the full 56-page Independent Director White Paper.
+                </p>
+
+                <form onsubmit="handleWhitepaperSubmit(event)" class="space-y-4 mt-5">
+                    <div>
+                        <label class="block text-xs font-bold text-navy-900 uppercase mb-1">Full Name *</label>
+                        <input type="text" id="wp-name" required placeholder="Alex Morgan" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-alabaster/50 focus:outline-none focus:border-navy-900">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-navy-900 uppercase mb-1">Corporate Email *</label>
+                        <input type="email" id="wp-email" required placeholder="alex@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-alabaster/50 focus:outline-none focus:border-navy-900">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-navy-900 uppercase mb-1">Organization &amp; Title *</label>
+                        <input type="text" id="wp-org" required placeholder="VP Global Operations, TechCorp" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-alabaster/50 focus:outline-none focus:border-navy-900">
+                    </div>
+                    <button type="submit" class="w-full py-3.5 rounded-xl text-sm font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 shadow-gold-glow transition-all cursor-pointer">
+                        Send Executive Summary &amp; White Paper
+                    </button>
+                </form>
+            </div>
+
+            <div id="wp-success-container" class="hidden text-center py-6 space-y-4">
+                <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <h4 class="text-xl font-bold text-navy-900">White Paper Dispatch Confirmed</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                    We have dispatched the Executive Summary and full 56-page PDF copy of <strong>The Next-Generation GCC (Oct 2026)</strong> to your corporate inbox.
+                </p>
+                <button onclick="closeWhitepaperModal()" class="px-6 py-2.5 rounded-xl text-xs font-bold bg-navy-900 text-white cursor-pointer">
+                    Return to GCC Council
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE APPLICATION LOGIC                                         -->
+    <!-- ===================================================================== -->
+    <script>
+        // ---------------------------------------------------------------------
+        // 1. Mobile Navigation Toggle
+        // ---------------------------------------------------------------------
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // ---------------------------------------------------------------------
+        // 2. GROWTH™ Framework Interactive Tabs Data & Renderer
+        // ---------------------------------------------------------------------
+        const growthPillarsData = {
+            G: {
+                letter: 'G',
+                title: 'Governance & Board Perspective',
+                shift: 'From nominal statutory compliance ("Paper Boards") to governance designed around enterprise dependency.',
+                challenge: 'Many Indian GCC subsidiaries maintain resident boards strictly for Companies Act filings, leaving parent boards blind to operational concentration, AI model exposure, and decision bottlenecks.',
+                deliverables: [
+                    'Eliminate "Paper Boards" with chartered Local Steering Committees',
+                    '4-Level RACI Matrix clarifying HQ vs. India decision authorities',
+                    'Section 166 resident director fiduciary alignment & statutory protection',
+                    'Quarterly Enterprise Dependency Dashboard for Parent Audit & Risk Committees'
+                ],
+                metrics: [
+                    { label: 'Board Risk Cadence', value: 'Quarterly Telemetry' },
+                    { label: 'Decision Authority', value: 'Documented 4-Level RACI' },
+                    { label: 'Independent Oversight', value: 'BoardOpp Director Placement' }
+                ],
+                sprintName: '3-Week GCC Board Dependency & RACI Audit'
+            },
+            R: {
+                letter: 'R',
+                title: 'Risk & Resilience',
+                shift: 'From passive Business Continuity checklists to tested Organisational Resilience.',
+                challenge: 'Over-concentration in saturated Tier-1 hubs (Bengaluru/Hyderabad), single-point human dependencies, and unverified third-party AI vendor outages threaten global operations.',
+                deliverables: [
+                    'Tier-1 Hub + Tier-2 Spoke location de-risking (Coimbatore, Vizag, Jaipur, Indore)',
+                    '14-Day Isolation Stress Test & cross-border escalation protocols',
+                    'Embedded Cybersecurity Centre of Excellence (CoE) readiness blueprint',
+                    'Controlled non-AI manual fallback procedures for mission-critical workflows'
+                ],
+                metrics: [
+                    { label: 'Isolation Readiness', value: '14-Day Continuity Tested' },
+                    { label: 'AI Fallback Coverage', value: '100% Critical Processes' },
+                    { label: 'Geographic Risk', value: 'Multi-City Hub & Spoke' }
+                ],
+                sprintName: '3-Week GCC Board Dependency & RACI Audit'
+            },
+            O: {
+                letter: 'O',
+                title: 'Operating Model & Strategic Evolution',
+                shift: 'From "What work can we move to India?" to "What enterprise outcomes can India own?"',
+                challenge: '90% of GCCs plateau at execution/integrated stages because budgets, tooling, and IP ownership remain trapped in overseas approval loops—or trigger tax Permanent Establishment (PE) risks.',
+                deliverables: [
+                    '36–60 Month TCO & Setup Modeling (Captive, BOT, GCCaaS, EOR, Pay-As-You-Go, JV)',
+                    'Target Operating Model (TOM) matching maturity to delivery structure',
+                    'OECD DEMPE & India Transfer Pricing (15.5% Safe Harbour) IP guardrails',
+                    'Roadmap from Execution Hub → Strategic Enterprise Hub → IP Innovation Hub'
+                ],
+                metrics: [
+                    { label: 'TCO Crossover Horizon', value: '24–36 Month Parity' },
+                    { label: 'Tax & IP Guardrails', value: 'OECD DEMPE Aligned' },
+                    { label: 'Setup Speed (Nano-GCC)', value: '< 90 Days Operational' }
+                ],
+                sprintName: 'GCC Setup, Structuring & Operating Model Blueprint'
+            },
+            W: {
+                letter: 'W',
+                title: 'Workforce & Leadership',
+                shift: 'From headcount capacity scaling to enterprise-critical leadership & IP retention.',
+                challenge: '18–22% technical attrition in Tier-1 cities and treating GCC heads as local delivery managers rather than global executives stalls innovation and destroys institutional knowledge.',
+                deliverables: [
+                    'Executive coaching elevating GCC Site Heads to global P&L co-owners',
+                    'Dual-track technical & managerial career paths preventing Tier-1 poaching',
+                    'Critical role succession architecture & cross-cultural HQ alignment',
+                    'Capability mapping & structured global leadership mobility programs'
+                ],
+                metrics: [
+                    { label: 'Critical Role Succession', value: '> 90% Coverage' },
+                    { label: 'Target Attrition', value: '< 10% Unadjusted' },
+                    { label: 'Internal Leadership Fill', value: '> 60% Rate' }
+                ],
+                sprintName: 'Independent Directorship & MD Board Mentoring'
+            },
+            T: {
+                letter: 'T',
+                title: 'Technology & AI Governance',
+                shift: 'From "Are we shipping faster?" to "Can we prove our AI systems are safe before harm occurs?"',
+                challenge: '83% of GCCs are scaling GenAI and 58% are building Agentic AI—yet Shadow AI, hallucinations, data leakage, and 6-week HQ approval bottlenecks expose the parent enterprise.',
+                deliverables: [
+                    '<72-Hour local AI sandbox pilot approval workflow (eliminating Shadow AI)',
+                    '<60-Second emergency kill-switch & mandatory Human-in-the-Loop (HITL) sign-offs',
+                    'Zero-Data-Retention (ZDR) commercial LLM vendor boundaries & RAG access audits',
+                    'Cross-border privacy compliance across India DPDP Act & EU AI Act'
+                ],
+                metrics: [
+                    { label: 'AI Pilot Approval SLA', value: '< 72 Hours' },
+                    { label: 'Emergency Kill-Switch', value: '< 60 Seconds' },
+                    { label: 'Data Leakage Guardrail', value: '100% ZDR Contracts' }
+                ],
+                sprintName: '6-Week AI Governance & Agentic Red-Teaming Sprint'
+            },
+            H: {
+                letter: 'H',
+                title: 'Human-Centric Sustainability & ESG',
+                shift: 'From an expensive compliance chore to Green Compute FinOps & enterprise RFP advantage.',
+                challenge: '24/7 unmonitored AI compute clusters drive 15–25% cloud waste while diverging mandates (SEBI BRSR Core, EU CSRD, ISO 14064) risk greenwashing liability without $200K ESG software.',
+                deliverables: [
+                    'Green Compute FinOps: automated idle shutdowns & PUE telemetry cutting 15–25% cloud spend',
+                    'Automated HR, facilities & Scope 2/3 compute carbon accounting (no costly software)',
+                    'Cross-border regulatory crosswalk (SEBI BRSR Core, EU CSRD/CSDDD, GRI)',
+                    'Third-party pre-assurance readiness dossiers & anti-greenwashing audit trails'
+                ],
+                metrics: [
+                    { label: 'Cloud Spend Reduction', value: '15% – 25% Savings' },
+                    { label: 'Assurance Standard', value: 'ISO 14064-3 Ready' },
+                    { label: 'Implementation Sprint', value: '90-Day Roadmap' }
+                ],
+                sprintName: '90-Day Green Compute FinOps & BRSR/ESG Sprint'
+            }
+        };
+
+        function selectGrowthPillar(key) {
+            const data = growthPillarsData[key];
+            if (!data) return;
+
+            // Update active tab styling
+            document.querySelectorAll('.growth-tab').forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('bg-alabaster', 'text-navy-900');
+            });
+            const activeBtn = document.getElementById(`tab-${key}`);
+            activeBtn.classList.remove('bg-alabaster', 'text-navy-900');
+            activeBtn.classList.add('tab-active');
+
+            // Render panel content
+            const container = document.getElementById('growth-pillar-content');
+            container.innerHTML = `
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="flex items-center gap-3">
+                            <span class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 font-serif-board font-bold text-2xl flex items-center justify-center">
+                                ${data.letter}
+                            </span>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-widest text-gold-700">PILLAR ${data.letter} · BOARDROOM IMPERATIVE</div>
+                                <h3 class="text-2xl font-bold text-navy-900">${data.title}</h3>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-white border-l-4 border-gold-500">
+                            <div class="text-xs font-bold uppercase tracking-wider text-slate-500">The Strategic Shift</div>
+                            <p class="text-sm font-bold text-navy-900 mt-1">${data.shift}</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">The Governance Blind Spot</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed">${data.challenge}</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5">What the GCC Council Delivers</h4>
+                            <ul class="space-y-2.5">
+                                ${data.deliverables.map(item => `
+                                    <li class="flex items-start gap-2.5 text-sm text-navy-900 font-medium">
+                                        <svg class="w-5 h-5 text-gold-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                        <span>${item}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-white rounded-2xl p-6 border border-slate-200 space-y-5">
+                        <div class="text-xs font-bold uppercase tracking-widest text-navy-900 border-b border-slate-200 pb-3">
+                            Boardroom Target Metrics &amp; SLAs
+                        </div>
+                        <div class="space-y-3">
+                            ${data.metrics.map(m => `
+                                <div class="p-3.5 rounded-xl bg-alabaster border border-slate-200 flex items-center justify-between">
+                                    <span class="text-xs font-semibold text-slate-600">${m.label}</span>
+                                    <span class="text-sm font-bold text-navy-900">${m.value}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+
+                        <div class="pt-2">
+                            <button onclick="selectServiceAndScroll('${data.sprintName}')" class="w-full py-3.5 px-5 rounded-xl text-xs font-bold bg-navy-900 hover:bg-navy-800 text-white transition-all cursor-pointer flex items-center justify-center gap-2">
+                                <span>Inquire About Pillar ${data.letter} Advisory</span>
+                                <span class="text-gold-400">→</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // ---------------------------------------------------------------------
+        // 3. Interactive GCC Governance Maturity Diagnostic
+        // ---------------------------------------------------------------------
+        const diagnosticQuestions = [
+            {
+                id: 'G',
+                pillar: 'G — Governance & Board Oversight',
+                question: 'Does your India GCC operate under a chartered Local Steering Committee with a documented 4-level RACI matrix and direct quarterly reporting to the Parent Board?',
+                score: 2
+            },
+            {
+                id: 'R',
+                pillar: 'R — Risk & Resilience',
+                question: 'Have you stress-tested a 14-day isolation scenario, diversified beyond single-city saturation risk, and established manual fallbacks for automated processes?',
+                score: 2
+            },
+            {
+                id: 'O',
+                pillar: 'O — Operating Model & Decision Rights',
+                question: 'Do local GCC leaders hold delegated authority over operational budgets, tooling, and hiring—with OECD DEMPE transfer-pricing IP guardrails in place?',
+                score: 2
+            },
+            {
+                id: 'W',
+                pillar: 'W — Workforce & Leadership',
+                question: 'Does your GCC Site Head participate in global executive strategy decisions, backed by >90% succession coverage and dual-track technical career paths?',
+                score: 2
+            },
+            {
+                id: 'T',
+                pillar: 'T — Technology & AI Governance',
+                question: 'Do you enforce <72-hour local AI pilot approvals, <60-second emergency kill-switches, Human-in-the-Loop sign-offs, and Zero-Data-Retention LLM contracts?',
+                score: 2
+            },
+            {
+                id: 'H',
+                pillar: 'H — Human-Centric ESG & Green Compute',
+                question: 'Are your cloud and AI compute clusters monitored via automated FinOps controls and tracked for assurance-ready Scope 2/3 BRSR/CSRD reporting?',
+                score: 2
+            }
+        ];
+
+        function renderDiagnosticQuestions() {
+            const container = document.getElementById('diagnostic-questions-container');
+            container.innerHTML = diagnosticQuestions.map((q, idx) => `
+                <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-700">${q.pillar}</span>
+                        <span class="text-xs font-bold text-slate-400">Question ${idx + 1} of 6</span>
+                    </div>
+                    <p class="text-sm font-semibold text-navy-900 leading-relaxed mb-4">${q.question}</p>
+                    <div class="grid grid-cols-5 gap-2">
+                        ${[1, 2, 3, 4, 5].map(val => {
+                            const labels = ['1 · Ad-Hoc', '2 · Basic', '3 · Defined', '4 · Managed', '5 · Optimized'];
+                            const isSelected = q.score === val;
+                            return `
+                                <button type="button" onclick="updateDiagnosticScore(${idx}, ${val})"
+                                    class="py-2.5 px-1.5 rounded-lg border text-[11px] sm:text-xs font-bold transition-all cursor-pointer text-center ${isSelected ? 'pill-selected' : 'bg-alabaster text-slate-600 border-slate-200 hover:border-navy-900'}">
+                                    ${labels[val - 1]}
+                                </button>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `).join('');
+            recalculateDiagnostic();
+        }
+
+        function updateDiagnosticScore(questionIdx, val) {
+            diagnosticQuestions[questionIdx].score = val;
+            renderDiagnosticQuestions();
+        }
+
+        function recalculateDiagnostic() {
+            const total = diagnosticQuestions.reduce((acc, q) => acc + q.score, 0);
+            const pct = Math.round((total / 30) * 100);
+
+            document.getElementById('diag-total-score').textContent = total;
+            document.getElementById('diag-level-percent').textContent = `${pct}% Maturity`;
+            document.getElementById('diag-progress-bar').style.width = `${pct}%`;
+
+            let levelBadge = 'LEVEL 1';
+            let levelTitle = 'Statutory Compliance (Paper Board)';
+            let levelDesc = 'Local entity exists primarily for statutory RoC filings. High manual overhead, reactive risk handling, and virtually no parent-board telemetry.';
+            let recText = 'Immediate Priority: Commission a 3-Week GCC Board Dependency & RACI Audit to establish foundational fiduciary guardrails and local steering charters.';
+
+            if (total >= 26) {
+                levelBadge = 'LEVEL 5';
+                levelTitle = 'Strategic Value Engine (Global Councils)';
+                levelDesc = 'Your GCC co-owns global product roadmaps, operates with full boardroom telemetry, and engineers proprietary IP and sustainable green compute.';
+                recText = 'Strategic Priority: Partner with the GCC Council for Independent Directorship placement (BoardOpp) and 2035 market-facing IP expansion.';
+            } else if (total >= 21) {
+                levelBadge = 'LEVEL 4';
+                levelTitle = 'Board-Integrated Telemetry (Risk Dashboards)';
+                levelDesc = 'Quarterly dashboards report enterprise risk, cyber posture, and AI governance directly to the Parent Board Risk/Audit Committee.';
+                recText = 'Next Step: Optimize cloud margins with our 90-Day Green Compute FinOps & BRSR/ESG Sprint and elevate site leadership via BoardEdu.';
+            } else if (total >= 15) {
+                levelBadge = 'LEVEL 3';
+                levelTitle = 'Chartered Steering (Local Committee)';
+                levelDesc = 'Standing local steering committees meet regularly with documented charters, but AI guardrails, Tier-2 de-risking, and ESG telemetry need strengthening.';
+                recText = 'Recommended Sprint: Deploy our 6-Week AI Governance & Agentic Red-Teaming Sprint to lock in <72-hr pilot approvals and DPDP/EU AI Act controls.';
+            } else if (total >= 10) {
+                levelBadge = 'LEVEL 2';
+                levelTitle = 'Operational Governance (Sprint SLAs)';
+                levelDesc = 'Oversight is confined to transactional IT tickets, headcount tracking, and operational SLAs while strategic decision rights remain bottlenecked at overseas HQ.';
+                recText = 'Priority Action: Commission a 3-Week GCC Board Dependency & RACI Audit to unlock local decision rights and eliminate HQ approval bottlenecks.';
+            }
+
+            document.getElementById('diag-level-badge').textContent = levelBadge;
+            document.getElementById('diag-level-title').textContent = levelTitle;
+            document.getElementById('diag-level-desc').textContent = levelDesc;
+            document.getElementById('diag-recommendation').textContent = recText;
+
+            // Render mini bars
+            const barsContainer = document.getElementById('diag-pillar-bars');
+            barsContainer.innerHTML = diagnosticQuestions.map(q => {
+                const barPct = (q.score / 5) * 100;
+                const barColor = q.score <= 2 ? 'bg-red-500' : (q.score === 3 ? 'bg-gold-500' : 'bg-emerald-600');
+                return `
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold mb-1">
+                            <span class="text-navy-900">${q.pillar}</span>
+                            <span class="text-slate-600">${q.score}/5</span>
+                        </div>
+                        <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                            <div class="${barColor} h-1.5 rounded-full transition-all duration-300" style="width: ${barPct}%"></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function openDiagnosticLeadModal() {
+            const total = diagnosticQuestions.reduce((acc, q) => acc + q.score, 0);
+            const levelTitle = document.getElementById('diag-level-title').textContent;
+            const breakdown = diagnosticQuestions.map(q => `${q.id}: ${q.score}/5`).join(', ');
+            
+            selectServiceAndScroll('Full Maturity Diagnostic Review');
+            const msgBox = document.getElementById('lead-message');
+            msgBox.value = `Diagnostic Score: ${total}/30 (${levelTitle}) | Pillar Breakdown: [${breakdown}]. Requesting full PDF report and 30-min Council review.`;
+        }
+
+        // ---------------------------------------------------------------------
+        // 4. Interactive GCC Establishment & Cost Model Explorer
+        // ---------------------------------------------------------------------
+        const setupModelsData = {
+            captive: {
+                name: '1. Fully Captive (100% Enterprise-Owned Subsidiary)',
+                timeline: '12 – 18 Months to Full Steady State',
+                capexProfile: 'High Upfront CapEx (₹55L – ₹1.35Cr+ setup, entity, fit-out & CXO search)',
+                opexProfile: 'Lowest Long-Term OpEx (Actuals + 15.5% statutory Transfer Pricing Safe Harbour; zero vendor margin leak)',
+                idealStage: 'Enterprises scaling 150+ FTEs with core proprietary IP, strict regulatory custody, and multi-year commitment.',
+                keyAdvantage: '100% control over culture, architecture, IP ownership, and direct global integration—delivering the lowest 3–5 year TCO.',
+                councilProtection: 'We design your Target Operating Model (TOM), replace nominal "Paper Boards" with chartered steering governance, place certified Independent Directors (BoardOpp), and lock in OECD DEMPE & Safe Harbour tax alignment.'
+            },
+            bot: {
+                name: '2. Build-Operate-Transfer (BOT — 18–36 Month Transition)',
+                timeline: '3 – 6 Months to Initial Operational Pods',
+                capexProfile: 'Low to Moderate Upfront (₹60L – ₹2Cr build fee + terminal buyout of ₹2.5L–₹5L/FTE at transfer)',
+                opexProfile: 'Moderate Run OpEx (Pass-through costs + 14–22% management markup during Operate phase, dropping to 0% post-transfer)',
+                idealStage: 'Mid-market & global firms wanting rapid market entry using partner bench speed with a contractual path to full ownership.',
+                keyAdvantage: 'De-risks initial hiring and facility setup while preserving a guaranteed, pre-priced transition to a wholly owned captive hub.',
+                councilProtection: 'Vendors often inflate transfer buyout formulas and retain key IP. The GCC Council audits your BOT MSA before signing, defines objective transfer SLAs, and installs parent-board oversight from Day 1.'
+            },
+            gccaas: {
+                name: '3. GCC-as-a-Service (GCCaaS / Zero-CapEx Managed Platform)',
+                timeline: '45 – 90 Days to Operational Launch',
+                capexProfile: 'Zero Real-Estate CapEx (₹25L – ₹60L platform onboarding; Grade-A managed seats at ₹18k–₹32k/seat/month)',
+                opexProfile: 'Predictable Subscription OpEx (8.33–12.5% hiring fee + monthly shared-services management retainer)',
+                idealStage: 'Mid-market and PE-backed companies (25–250 FTEs) seeking fast, asset-light scaling without real-estate lock-ins.',
+                keyAdvantage: 'Combines your own Indian legal entity with turnkey managed workspaces, HR/payroll administration, and talent sourcing.',
+                councilProtection: 'Pure-play accelerators manage seats and facilities—not boardroom risk. We act as your independent fiduciary layer, governing AI security, RACI decision rights, and FinOps spend.'
+            },
+            eor: {
+                name: '4. Employer of Record (EOR / Rapid 10–30 FTE Pod)',
+                timeline: '15 – 30 Days to First Engineer Onboarding',
+                capexProfile: 'Zero CapEx ($0 / ₹0 entity incorporation cost)',
+                opexProfile: 'Employee Gross CTC + Statutory Benefits + Flat Platform Fee (₹25,000 – ₹45,000 per FTE/month)',
+                idealStage: 'High-growth scaleups and PE portfolio firms validating a 10–30 person engineering or AI pod before committing to a local entity.',
+                keyAdvantage: 'Fastest possible entry into India’s talent pool with zero corporate registration friction and flexible exit options.',
+                councilProtection: 'Extended EOR usage creates Permanent Establishment (PE) tax exposure and IP assignment gaps. We safeguard IP contracts, enforce Zero-Data-Retention AI rules, and plan your smooth graduation to a formal GCC.'
+            },
+            payg: {
+                name: '5. Pay-As-You-Go (Fractional / Flex-GCC)',
+                timeline: 'Immediate / Sprint-Based Activation',
+                capexProfile: 'Zero CapEx (Device-as-a-Service laptops at ₹3k–₹5k/mo; flex co-working passes at ₹8k–₹12k/mo)',
+                opexProfile: 'Variable Consumption OpEx (Billed per sprint or monthly pod at ₹1.5L–₹3L/developer with 30-day exit clauses)',
+                idealStage: 'Mid-market innovators with fluctuating R&D workloads requiring zero long-term balance-sheet commitment.',
+                keyAdvantage: 'Maximum elasticity—scale pods up or down dynamically without stranded bench costs or multi-year lease liabilities.',
+                councilProtection: 'We prevent shadow IT/AI sprawl across fractional pods, enforce strict access controls (RAG/RBAC), and track unit-level cloud FinOps accountability.'
+            },
+            jv: {
+                name: '6. Joint Venture (JV) / Shared Ownership Architecture',
+                timeline: '6 – 12 Months (JV Structuring & Regulatory Approvals)',
+                capexProfile: 'Shared Equity & CapEx Split (Proportional to negotiated JV ownership agreement)',
+                opexProfile: 'Shared Operating Economics (Partner provides local infrastructure/talent; Parent contributes core tech/processes)',
+                idealStage: 'Enterprises entering complex regulated verticals or exploring market-facing commercial co-creation in India & APAC.',
+                keyAdvantage: 'The local partner acts as a vested co-owner rather than a vendor—accelerating regulatory navigation and local ecosystem access.',
+                councilProtection: 'We structure deadlock-resolution mechanisms, board voting rights, IP ring-fencing, and exit valuation clauses in your JV shareholder agreement.'
+            }
+        };
+
+        function selectSetupModel(modelKey) {
+            const m = setupModelsData[modelKey];
+            if (!m) return;
+
+            document.querySelectorAll('.model-btn').forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-white', 'border-gold-500');
+                btn.classList.add('bg-alabaster', 'text-navy-900', 'border-slate-200');
+            });
+            const activeBtn = document.getElementById(`model-btn-${modelKey}`);
+            activeBtn.classList.remove('bg-alabaster', 'text-navy-900', 'border-slate-200');
+            activeBtn.classList.add('bg-navy-900', 'text-white', 'border-gold-500');
+
+            const panel = document.getElementById('setup-model-panel');
+            panel.innerHTML = `
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-navy-900 text-gold-400 text-xs font-bold uppercase tracking-wider">
+                            Setup Timeline: ${m.timeline}
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy-900">${m.name}</h3>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div class="p-4 rounded-xl bg-white border border-slate-200">
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Upfront CapEx Profile</div>
+                                <p class="text-sm font-semibold text-navy-900 mt-1.5 leading-relaxed">${m.capexProfile}</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-white border border-slate-200">
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Ongoing OpEx Profile</div>
+                                <p class="text-sm font-semibold text-navy-900 mt-1.5 leading-relaxed">${m.opexProfile}</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-3">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-gold-700">Ideal Company Stage:</span>
+                                <p class="text-sm text-navy-900 font-medium mt-0.5">${m.idealStage}</p>
+                            </div>
+                            <div class="pt-2 border-t border-slate-100">
+                                <span class="text-xs font-bold uppercase tracking-wider text-gold-700">Primary Commercial Advantage:</span>
+                                <p class="text-sm text-slate-600 mt-0.5">${m.keyAdvantage}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-navy-900 text-white rounded-2xl p-6 sm:p-7 border border-gold-500/40 space-y-4">
+                        <div class="flex items-center gap-2 text-gold-400 text-xs font-bold uppercase tracking-widest">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            <span>How GCC Council Protects Your Interests</span>
+                        </div>
+                        <p class="text-sm text-slate-200 leading-relaxed">
+                            ${m.councilProtection}
+                        </p>
+                        <div class="pt-3">
+                            <button onclick="selectServiceAndScroll('GCC Setup, Structuring & Operating Model Blueprint')" class="w-full py-3.5 px-5 rounded-xl text-xs font-bold bg-gold-600 hover:bg-gold-500 text-navy-900 transition-all cursor-pointer">
+                                Simulate 3-Year TCO For This Model →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // ---------------------------------------------------------------------
+        // 5. Render All 11 Council Leaders Directory
+        // ---------------------------------------------------------------------
+        const councilLeaders = [
+            {
+                initials: 'DM',
+                name: 'Divya Momaya',
+                role: 'Founder, MentorMyBoard',
+                pillars: ['Board Governance', 'Independent Directorship'],
+                bio: 'Company Secretary & Independent Director with 20+ years anchoring boardroom effectiveness and convening the GCC Council.'
+            },
+            {
+                initials: 'RT',
+                name: 'Rupam Tandon',
+                role: 'GROWTH™ Framework Architect',
+                pillars: ['Pillar G · Governance'],
+                bio: '25+ years leading GCC strategy, board governance, and institutional transformation from cost centres to value engines.'
+            },
+            {
+                initials: 'RS',
+                name: 'Richa Shekhar',
+                role: 'Operating Model Lead',
+                pillars: ['Pillar O · Operating Model'],
+                bio: 'Veteran GCC advisor specializing in establishment architectures, Target Operating Models, and strategic enterprise evolution.'
+            },
+            {
+                initials: 'SN',
+                name: 'Sapna Nair',
+                role: 'GCC Builder & Strategist',
+                pillars: ['Pillar G · Governance', 'Scale-Up Engineering'],
+                bio: '28+ years scaling global product engineering GCCs, enterprise dependency dashboards, and board-integrated operating models.'
+            },
+            {
+                initials: 'AP',
+                name: 'Anjali Paradkar',
+                role: 'Enterprise CIO/CTO & AI Lead',
+                pillars: ['Pillar T · Tech & AI Governance'],
+                bio: 'Seasoned CIO/CTO and AI Governance advocate architecting responsible AI guardrails, Model Risk Management, and digital velocity.'
+            },
+            {
+                initials: 'SC',
+                name: 'Subhojit Chandra',
+                role: 'AI Governance & ESG Lead',
+                pillars: ['Pillar T · Tech & AI', 'Pillar H · ESG & FinOps'],
+                bio: 'Leads AI governance diagnostics, DPDP privacy boundaries, Green Compute FinOps, and BRSR Core/CSRD pre-assurance frameworks.'
+            },
+            {
+                initials: 'KB',
+                name: 'Khushboo Bhavsar',
+                role: 'People & Culture Lead',
+                pillars: ['Pillar W · Workforce & Leadership'],
+                bio: '20+ years as Director of People & Governance designing leadership pipelines, succession coverage, and dual-track retention.'
+            },
+            {
+                initials: 'SD',
+                name: 'Swarup Deshpande',
+                role: 'Greenfield & Brownfield Lead',
+                pillars: ['Pillar W · Workforce', 'GCC Setup Execution'],
+                bio: '30+ years delivering greenfield/brownfield global capability centres, cross-cultural HQ alignment, and executive readiness.'
+            },
+            {
+                initials: 'LR',
+                name: 'Latha Ramprasad',
+                role: 'Enterprise Risk & Audit Lead',
+                pillars: ['Pillar R · Risk & Resilience'],
+                bio: 'Extensive internal audit, SOX testing, and organisational resilience leadership protecting parent boards against operational disruption.'
+            },
+            {
+                initials: 'MS',
+                name: 'Mala Sharma',
+                role: 'Quality & Compliance Lead',
+                pillars: ['Pillar G · Governance', 'Pillar R · Risk'],
+                bio: 'Specializes in quality risk management, cross-border regulatory compliance, and boardroom risk oversight frameworks.'
+            },
+            {
+                initials: 'MR',
+                name: 'M. S. Ravi',
+                role: 'ESG & Financial Control Lead',
+                pillars: ['Pillar H · ESG', 'Pillar W · Workforce'],
+                bio: 'Deep expertise in P&L governance, cost control, BRSR sustainability reporting, and stakeholder value creation.'
+            }
+        ];
+
+        function renderCouncilDirectory() {
+            const grid = document.getElementById('council-directory-grid');
+            grid.innerHTML = councilLeaders.map(leader => `
+                <div class="bg-alabaster rounded-2xl p-6 border border-slate-200 hover:border-gold-500 hover:shadow-executive transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3.5 mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 border border-gold-500/40 font-serif-board font-bold text-lg flex items-center justify-center shrink-0">
+                                ${leader.initials}
+                            </div>
+                            <div>
+                                <h3 class="text-base font-bold text-navy-900 leading-snug font-sans">${leader.name}</h3>
+                                <p class="text-xs font-semibold text-gold-700 mt-0.5">${leader.role}</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            ${leader.bio}
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-3 border-t border-slate-200">
+                        ${leader.pillars.map(p => `
+                            <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-[10px] font-bold text-navy-900">
+                                ${p}
+                            </span>
+                        `).join('')}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ---------------------------------------------------------------------
+        // 6. Consultation Pre-Selection & Modal Controls
+        // ---------------------------------------------------------------------
+        function selectServiceAndScroll(serviceValue) {
+            const selectEl = document.getElementById('lead-interest');
+            if (selectEl) {
+                for (let i = 0; i < selectEl.options.length; i++) {
+                    if (selectEl.options[i].value === serviceValue) {
+                        selectEl.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+            const target = document.getElementById('partner-consultation');
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function openConsultationModal(defaultTopic) {
+            selectServiceAndScroll(defaultTopic || 'General Partnership Inquiry');
+        }
+
+        function handlePartnerSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('lead-name').value;
+            const company = document.getElementById('lead-company').value;
+            const interest = document.getElementById('lead-interest').value;
+
+            document.getElementById('success-summary-text').innerHTML = `
+                Thank you, <strong>${name}</strong>. Your inquiry for <strong>${company}</strong> regarding <strong>${interest}</strong> has been routed to the MentorMyBoard GCC Council Principals. We will contact you within 1 business day.
+            `;
+            document.getElementById('partner-inquiry-form').classList.add('hidden');
+            document.getElementById('partner-inquiry-success').classList.remove('hidden');
+        }
+
+        function resetPartnerForm() {
+            document.getElementById('partner-inquiry-form').reset();
+            document.getElementById('partner-inquiry-success').classList.add('hidden');
+            document.getElementById('partner-inquiry-form').classList.remove('hidden');
+        }
+
+        // White Paper Modal Controls
+        function openWhitepaperModal() {
+            document.getElementById('whitepaper-modal').classList.remove('hidden');
+        }
+        function closeWhitepaperModal() {
+            document.getElementById('whitepaper-modal').classList.add('hidden');
+            setTimeout(() => {
+                document.getElementById('wp-success-container').classList.add('hidden');
+                document.getElementById('wp-form-container').classList.remove('hidden');
+            }, 200);
+        }
+        function handleWhitepaperSubmit(e) {
+            e.preventDefault();
+            document.getElementById('wp-form-container').classList.add('hidden');
+            document.getElementById('wp-success-container').classList.remove('hidden');
+        }
+
+        // Initialize interactive sections on DOM load
+        document.addEventListener('DOMContentLoaded', () => {
+            selectGrowthPillar('G');
+            renderDiagnosticQuestions();
+            selectSetupModel('captive');
+            renderCouncilDirectory();
+        });
+    </script>
+</body>
+</html>
